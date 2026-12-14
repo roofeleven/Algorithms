@@ -28,7 +28,7 @@
 | [박지원](https://github.com/dionypark) | ○ | ○ | ○ | 0/3 |
 | [원정재](https://github.com/Quart512) | ○ | ○ | ○ | 0/3 |
 | [유하람](https://github.com/Ryuharam) | ○ | ○ | ○ | 0/3 |
-| [이선우](https://github.com/Sen-Yu) | ○ | ○ | ○ | 0/3 |
+| [이선우](https://github.com/Sen-Yu) | [●](./%EC%9D%B4%EC%84%A0%EC%9A%B0/BOJ-18352/) | [●](./%EC%9D%B4%EC%84%A0%EC%9A%B0/BOJ-1446/) | [●](./%EC%9D%B4%EC%84%A0%EC%9A%B0/BOJ-1916/) | 3/3 |
 | [이호준](https://github.com/HojuneLee0106) | ○ | ○ | ○ | 0/3 |
 
 ● 제출 · △ 풀이 시도 · ○ 미제출 · — 문제 등록 전
