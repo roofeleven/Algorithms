@@ -29,7 +29,7 @@
 | [원정재](https://github.com/Quart512) | [●](./%EC%9B%90%EC%A0%95%EC%9E%AC/BOJ-18352/) | ○ | ○ | 1/3 |
 | [유하람](https://github.com/Ryuharam) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-18352/) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-1446/) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-1916/) | 3/3 |
 | [이선우](https://github.com/Sen-Yu) | [●](./%EC%9D%B4%EC%84%A0%EC%9A%B0/BOJ-18352/) | [●](./%EC%9D%B4%EC%84%A0%EC%9A%B0/BOJ-1446/) | [●](./%EC%9D%B4%EC%84%A0%EC%9A%B0/BOJ-1916/) | 3/3 |
-| [이호준](https://github.com/HojuneLee0106) | [●](./%EC%9D%B4%ED%98%B8%EC%A4%80/BOJ-18352/) | [●](./%EC%9D%B4%ED%98%B8%EC%A4%80/BOJ-1446/) | ○ | 2/3 |
+| [이호준](https://github.com/HojuneLee0106) | [●](./%EC%9D%B4%ED%98%B8%EC%A4%80/BOJ-18352/) | [●](./%EC%9D%B4%ED%98%B8%EC%A4%80/BOJ-1446/) | [●](./%EC%9D%B4%ED%98%B8%EC%A4%80/BOJ-1916/) | 3/3 |
 
 ● 제출 · △ 풀이 시도 · ○ 미제출 · — 문제 등록 전
 
