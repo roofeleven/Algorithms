@@ -14,7 +14,7 @@
 
 | 플랫폼 | 제출 폴더 | 문제 링크 |
 | :--- | :--- | :--- |
-| 백준 | `BOJ-24479` | [\_](https://www.acmicpc.net/problem/24479) |
+| 백준 | `BOJ-24479` | [알고리즘 수업 - 깊이 우선 탐색 1](https://www.acmicpc.net/problem/24479) |
 | 백준 | `BOJ-1189` | [컴백홈](https://www.acmicpc.net/problem/1189) |
 | 백준 | `BOJ-13023` | [ABCDE](https://www.acmicpc.net/problem/13023) |
 
