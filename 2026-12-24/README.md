@@ -6,7 +6,7 @@
 
 | 출제자 | 토론일 (KST) | 출제 상태 |
 | :---: | :---: | :---: |
-| [김세령](https://github.com/kimSR0916) | 2026/12/24(목) | 출제 완료 |
+| [김세령](https://github.com/kimSR0916) | 2026/12/24(목) | 출제 중 |
 
 토론 시작 전까지 제출해 주세요.
 
@@ -14,22 +14,21 @@
 
 | 플랫폼 | 제출 폴더 | 문제 링크 |
 | :--- | :--- | :--- |
-| 백준 | `BOJ-24479` | [알고리즘 수업 - 깊이 우선 탐색 1](https://www.acmicpc.net/problem/24479) |
 | 백준 | `BOJ-1189` | [컴백홈](https://www.acmicpc.net/problem/1189) |
 | 백준 | `BOJ-13023` | [ABCDE](https://www.acmicpc.net/problem/13023) |
 
-제출 경로 예시 — `2026-12-24/본인이름/BOJ-24479/solution.py`
+제출 경로 예시 — `2026-12-24/본인이름/BOJ-1189/solution.py`
 
 ## Dashboard
 
-| 멤버 | BOJ-24479 | BOJ-1189 | BOJ-13023 | 해결 |
-| :--- | :---: | :---: | :---: | :---: |
-| [김세령](https://github.com/kimSR0916) | ○ | ○ | ○ | 0/3 |
-| [박지원](https://github.com/dionypark) | ○ | ○ | ○ | 0/3 |
-| [원정재](https://github.com/Quart512) | ○ | ○ | ○ | 0/3 |
-| [유하람](https://github.com/Ryuharam) | ○ | ○ | ○ | 0/3 |
-| [이선우](https://github.com/Sen-Yu) | ○ | ○ | ○ | 0/3 |
-| [이호준](https://github.com/HojuneLee0106) | ○ | ○ | ○ | 0/3 |
+| 멤버 | BOJ-1189 | BOJ-13023 | 해결 |
+| :--- | :---: | :---: | :---: |
+| [김세령](https://github.com/kimSR0916) | ○ | ○ | 0/2 |
+| [박지원](https://github.com/dionypark) | ○ | ○ | 0/2 |
+| [원정재](https://github.com/Quart512) | ○ | ○ | 0/2 |
+| [유하람](https://github.com/Ryuharam) | ○ | ○ | 0/2 |
+| [이선우](https://github.com/Sen-Yu) | ○ | ○ | 0/2 |
+| [이호준](https://github.com/HojuneLee0106) | ○ | ○ | 0/2 |
 
 ● 제출 · △ 풀이 시도 · ○ 미제출 · — 문제 등록 전
 
