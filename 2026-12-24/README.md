@@ -27,7 +27,7 @@
 | [김세령](https://github.com/kimSR0916) | ○ | ○ | ○ | 0/3 |
 | [박지원](https://github.com/dionypark) | ○ | ○ | ○ | 0/3 |
 | [원정재](https://github.com/Quart512) | ○ | ○ | ○ | 0/3 |
-| [유하람](https://github.com/Ryuharam) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-24479/) | ○ | ○ | 1/3 |
+| [유하람](https://github.com/Ryuharam) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-24479/) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-1189/) | ○ | 2/3 |
 | [이선우](https://github.com/Sen-Yu) | ○ | ○ | ○ | 0/3 |
 | [이호준](https://github.com/HojuneLee0106) | ○ | ○ | ○ | 0/3 |
 
