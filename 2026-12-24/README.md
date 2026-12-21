@@ -29,7 +29,7 @@
 | [원정재](https://github.com/Quart512) | ○ | ○ | ○ | 0/3 |
 | [유하람](https://github.com/Ryuharam) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-24479/) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-1189/) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-13023/) | 3/3 |
 | [이선우](https://github.com/Sen-Yu) | ○ | ○ | ○ | 0/3 |
-| [이호준](https://github.com/HojuneLee0106) | ○ | ○ | ○ | 0/3 |
+| [이호준](https://github.com/HojuneLee0106) | [●](./%EC%9D%B4%ED%98%B8%EC%A4%80/BOJ-24479/) | [●](./%EC%9D%B4%ED%98%B8%EC%A4%80/BOJ-1189/) | [●](./%EC%9D%B4%ED%98%B8%EC%A4%80/BOJ-13023/) | 3/3 |
 
 ● 제출 · △ 풀이 시도 · ○ 미제출 · — 문제 등록 전
 
