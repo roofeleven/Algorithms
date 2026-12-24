@@ -5,9 +5,9 @@ end_date: '2026-12-31'
 discussion_date: '2026-12-31'
 discussion_time: null
 problems:
-- title: ''
-  url: ''
-- title: ''
-  url: ''
-- title: ''
-  url: ''
+- title: "촌수계산"
+  url: "https://www.acmicpc.net/problem/2644"
+- title: "케빈 베이컨의 6단계 법칙"
+  url: "https://www.acmicpc.net/problem/1389"
+- title: "타임머신"
+  url: "https://www.acmicpc.net/problem/11657"
