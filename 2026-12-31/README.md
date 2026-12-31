@@ -24,7 +24,7 @@
 
 | 멤버 | BOJ-2644 | BOJ-1389 | BOJ-11657 | 해결 |
 | :--- | :---: | :---: | :---: | :---: |
-| [김세령](https://github.com/kimSR0916) | [●](./%EA%B9%80%EC%84%B8%EB%A0%B9/BOJ-2644/) | ○ | ○ | 1/3 |
+| [김세령](https://github.com/kimSR0916) | [●](./%EA%B9%80%EC%84%B8%EB%A0%B9/BOJ-2644/) | [●](./%EA%B9%80%EC%84%B8%EB%A0%B9/BOJ-1389/) | ○ | 2/3 |
 | [박지원](https://github.com/dionypark) | ○ | ○ | ○ | 0/3 |
 | [원정재](https://github.com/Quart512) | [●](./%EC%9B%90%EC%A0%95%EC%9E%AC/BOJ-2644/) | [●](./%EC%9B%90%EC%A0%95%EC%9E%AC/BOJ-1389/) | ○ | 2/3 |
 | [유하람](https://github.com/Ryuharam) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-2644/) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-1389/) | [●](./%EC%9C%A0%ED%95%98%EB%9E%8C/BOJ-11657/) | 3/3 |
